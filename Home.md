@@ -1,19 +1,27 @@
-# Project Wiki
+# ArmController-V7 Wiki
 
-## What this project is
-Brief description of the goal and what the project does.
+Embedded motor controller and motion control framework (V7).
+
+## Key features
+- Multi-axis motor control
+- S-curve motion profiles
+- Feed-forward + PID
+- Encoder support
+
+## Target platforms
+- ESP32
+- RP2040
 
 ## Status
-- Current state: WIP / Stable / Prototype
-- Main target platform: (e.g. RP2040 / ESP32 / Arduino framework)
+Work in progress.
 
 ## Quick links
 - [[Getting Started]]
-- [[Architecture]]
-- [[FAQ]]
+- [[Firmware]]
+- [[Hardware]]
 
-## Repository layout (quick view)
+## Repository layout
 - `firmware/` — firmware sources
-- `docs/` — extra documentation (optional)
-- `tools/` — helper scripts/tools (optional)
-
+- `hardware/ ControllerV7.0/` — hardware design files
+- `ParametriDefault.txt` — default parameters
+- `testGcode.txt` — sample G-code / test commands
