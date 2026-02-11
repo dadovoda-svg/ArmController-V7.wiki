@@ -1,7 +1,4 @@
-[[Home]]
-
-[[Getting Started]]
-
-[[Architecture]]
-
-[[FAQ]]
+- [[Home]]
+- [[Getting Started]]
+- [[Firmware]]
+- [[Hardware]]
